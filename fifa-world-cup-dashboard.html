@@ -14,4 +14,199 @@
 /* Consistent visual treatment for screenshots throughout project detail pages */
 .detail-section img,.case-shot img,.case-hero-visual img{transition:transform .6s cubic-bezier(.2,.7,.2,1),filter .4s,box-shadow .4s}
 .detail-section img:hover,.case-shot img:hover,.case-hero-visual img:hover{transform:translateY(-4px) scale(1.012);filter:saturate(1.08) brightness(1.035);box-shadow:0 18px 38px rgba(0,0,0,.3)}
-</style></head><body><header><div class="wrap"><a class="brand" href="index.html#home">Kazi Mahfujur Rahman</a><nav aria-label="Main"><a href="index.html#home">Home</a><a href="index.html#about">About</a><a href="index.html#resume">Resume</a><a href="index.html#publications">Research</a><a class="on" href="index.html#projects">Projects</a><a href="index.html#contact">Contact</a></nav></div></header><main class="wrap page-shell"><div class="page-head"><div class="crumb"><a href="index.html#projects">Projects</a> / <a href="excel-projects.html">Excel Projects</a> / FIFA WC Dashboard</div><a class="lnk" href="excel-projects.html">← Back to Excel projects</a></div><div class="detail-hero"><div class="detail-copy"><span class="cat">Excel project</span><h1>FIFA WC Dashboard</h1><p>An interactive Excel dashboard exploring FIFA World Cup history and tournament statistics.</p><div class="info-strip"><span class="pill">Microsoft Excel</span><span class="pill">Data visualization</span></div><div class="actions"><a class="btn fill" href="https://1drv.ms/x/c/4f66b77140e9936e/IQRyQoFJpHE6Sb_Kk5e8R3gAAR3siKNbTP6iwaSGzTFOk2s" target="_blank" rel="noopener noreferrer">Open live workbook ↗</a></div></div><img src="assets/fifa-world-cup-dashboard.jpg" alt="FIFA WC Dashboard cover image"></div><section class="detail-section"><h2>Project overview</h2><p>The dashboard presents World Cup history and selected-year summaries, including audience, goals, match statistics, winners, awards, cards, participating teams, and country-level performance views.</p></section><section class="detail-section dashboard-gallery"><h2>Dashboard pages</h2><div class="dashboard-page-grid"><figure class="dashboard-page"><img src="assets/fifa-world-cup-page-1.png" alt="FIFA World Cup Overview & Tournament Highlights — first page" loading="lazy"><figcaption>FIFA World Cup Overview &amp; Tournament Highlights</figcaption></figure><figure class="dashboard-page"><img src="assets/fifa-world-cup-page-2.png" alt="Country Performance & Goal Statistics — second page" loading="lazy"><figcaption>Country Performance &amp; Goal Statistics</figcaption></figure></div></section><section class="detail-section"><h2>What this project demonstrates</h2><ul><li>Organizing data and presenting information in a clear, decision-friendly format.</li><li>Applying the selected tools to a practical reporting or analytics use case.</li><li>Designing an experience that makes key information easier to explore.</li></ul></section><div class="back-row"><a class="lnk" href="excel-projects.html">← Back to Excel projects</a></div></main><footer><div class="wrap">© 2026 Kazi Mahfujur Rahman. All rights reserved.</div></footer></body></html>
+</style>
+<style id="fifa-case-study-style">
+.detail-section{position:relative;overflow:hidden;margin:24px 0;padding:26px;border:1px solid var(--line2);border-radius:18px;background:linear-gradient(145deg,var(--card),color-mix(in srgb,var(--card) 84%,var(--tint)));box-shadow:0 12px 28px rgba(0,0,0,.17);transition:transform .32s ease,box-shadow .32s ease,border-color .32s ease}
+.detail-section:hover{transform:translateY(-3px);box-shadow:0 20px 38px rgba(0,0,0,.24);border-color:var(--accent)}
+.detail-section h2{display:flex;align-items:center;gap:12px;font-size:1.55rem;letter-spacing:-.025em;padding-bottom:13px;margin-bottom:18px}
+.detail-section h2:after{content:"";display:block;flex:1;height:2px;background:linear-gradient(90deg,var(--accent),transparent);opacity:.7}
+.detail-section h3{margin-top:22px;padding:10px 14px;border-left:3px solid var(--accent);border-radius:0 10px 10px 0;background:var(--tint);color:var(--text);font-size:1.05rem}
+.detail-section p,.detail-section li{line-height:1.8}.detail-section ul{padding-left:22px}.detail-section li{padding:5px 0}
+.detail-hero{position:relative;gap:34px;padding:26px;border:1px solid var(--line2);border-radius:20px;background:linear-gradient(135deg,var(--card),var(--tint));box-shadow:0 18px 42px rgba(0,0,0,.22);overflow:hidden}
+.detail-hero:before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:var(--accent)}
+.detail-copy h1{letter-spacing:-.035em}.detail-hero img{border-radius:16px;box-shadow:0 18px 44px rgba(0,0,0,.32)}
+.info-strip{gap:9px}.pill{padding:7px 14px;background:var(--tint);box-shadow:0 4px 12px rgba(0,0,0,.1);transition:transform .25s,background .25s}.pill:hover{transform:translateY(-2px)}
+.metric-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:20px 0}
+.metric-card{padding:18px 16px;border:1px solid var(--line2);border-radius:15px;background:linear-gradient(145deg,var(--tint),var(--card));box-shadow:0 9px 22px rgba(0,0,0,.13);transition:transform .28s,box-shadow .28s,border-color .28s}
+.metric-card:hover{transform:translateY(-4px);box-shadow:0 16px 30px rgba(0,0,0,.22);border-color:var(--accent)}
+.metric-card strong{display:block;color:var(--accent);font-size:clamp(1.45rem,3vw,2rem);line-height:1.15;margin-bottom:7px}
+.metric-card span{display:block;color:var(--muted);font-size:.82rem;line-height:1.45}
+.case-wide{margin:22px 0}.case-wide figure{margin:0;border:1px solid var(--line2);border-radius:16px;overflow:hidden;background:var(--tint);box-shadow:0 12px 30px rgba(0,0,0,.2)}
+.case-wide img{width:100%;height:auto;display:block;border-radius:0;transition:transform .55s,filter .4s}
+.case-wide figure:hover img{transform:scale(1.012);filter:saturate(1.08) brightness(1.04)}
+.case-wide figcaption{padding:12px 16px;color:var(--muted);font-size:.86rem;border-top:1px solid var(--line2)}
+.table-wrap{border:1px solid var(--line2);border-radius:14px;overflow-x:auto;box-shadow:0 10px 24px rgba(0,0,0,.13)}
+.table-wrap table{border-collapse:collapse;width:100%}.table-wrap thead th{background:#173746!important;color:#fff!important;font-weight:700}
+.table-wrap tbody tr:nth-child(even){background:var(--tint)}.table-wrap tbody td{color:var(--text);line-height:1.6}
+.table-wrap th,.table-wrap td{padding:11px 13px;border-bottom:1px solid var(--line2);text-align:left}
+.note{padding:17px 19px;border:1px solid var(--line2);border-left:4px solid var(--accent);border-radius:12px;background:var(--tint);color:var(--text);box-shadow:0 8px 20px rgba(0,0,0,.12);margin:18px 0}
+.actions .btn{transition:transform .25s,box-shadow .25s}.actions .btn:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(0,0,0,.22)}
+@media(max-width:760px){.detail-hero{padding:18px;grid-template-columns:1fr}.detail-section{padding:19px;margin:17px 0}.detail-section h2{font-size:1.3rem}.detail-hero img{margin-top:6px}.metric-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.metric-grid{grid-template-columns:1fr 1fr}.metric-card{padding:14px 12px}}
+@media(prefers-reduced-motion:reduce){.detail-section,.detail-section img,.metric-card,.btn,.pill{transition:none!important}}
+</style>
+</head><body><header><div class="wrap"><a class="brand" href="index.html#home">Kazi Mahfujur Rahman</a><nav aria-label="Main"><a href="index.html#home">Home</a><a href="index.html#about">About</a><a href="index.html#resume">Resume</a><a href="index.html#publications">Research</a><a class="on" href="index.html#projects">Projects</a><a href="index.html#contact">Contact</a></nav></div></header>
+<main class="wrap page-shell">
+<div class="page-head">
+  <div class="crumb"><a href="index.html#projects">Projects</a> / <a href="excel-projects.html">Excel Projects</a> / FIFA WC Dashboard</div>
+  <a class="lnk" href="excel-projects.html">← Back to Excel projects</a>
+</div>
+<div class="detail-hero">
+  <div class="detail-copy">
+    <span class="cat">Excel project</span>
+    <h1>FIFA WC Dashboard</h1>
+    <p>A two-page interactive Excel dashboard exploring FIFA World Cup history, tournament-level statistics, and country-level performance from 1930 to 2022.</p>
+    <div class="info-strip">
+      <span class="pill">Microsoft Excel</span><span class="pill">PivotTables</span><span class="pill">PivotCharts</span>
+      <span class="pill">Slicers</span><span class="pill">Dashboard navigation</span><span class="pill">Sports analytics</span>
+    </div>
+    <div class="actions">
+      <a class="btn fill" href="https://1drv.ms/x/c/4f66b77140e9936e/IQRyQoFJpHE6Sb_Kk5e8R3gAAR3siKNbTP6iwaSGzTFOk2s" target="_blank" rel="noopener noreferrer">Open live workbook ↗</a>
+      <a class="btn" href="https://github.com/KM-Rahman/FIFA_World_Cup_Dashboard/" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
+    </div>
+  </div>
+  <img src="assets/fifa-world-cup-dashboard.jpg" alt="FIFA World Cup Excel Dashboard cover image">
+</div>
+
+<section class="detail-section">
+  <h2>Project Overview</h2>
+  <p>The FIFA WC Dashboard organizes historical tournament information into two connected dashboard pages. The first page presents an overview of World Cup tournaments, including audience, goals, matches, participating teams, winners, awards, and disciplinary cards. The second page focuses on team-level performance, allowing a selected country to be examined through goals scored, goals against, wins, losses, draws, and points.</p>
+  <p>The workbook separates tournament-year data, team data, supporting PivotTables, and the two dashboard pages. Navigation icons connect the dashboard pages, while the visible team selection controls support country-level exploration.</p>
+  <div class="metric-grid">
+    <div class="metric-card"><strong>22</strong><span>World Cup tournament editions represented (1930–2022)</span></div>
+    <div class="metric-card"><strong>962</strong><span>Total matches recorded in the year-level data</span></div>
+    <div class="metric-card"><strong>2,720</strong><span>Total goals recorded in the year-level data</span></div>
+    <div class="metric-card"><strong>43.94M</strong><span>Total tournament attendance recorded</span></div>
+  </div>
+  <div class="note"><strong>Data basis:</strong> These figures are calculated from the supplied workbook's “WC Database - Year” worksheet. They describe the values stored in that worksheet and are not independently audited historical statistics.</div>
+</section>
+
+<section class="detail-section">
+  <h2>Project Objectives</h2>
+  <ul>
+    <li>Present historical FIFA World Cup tournament information in a consolidated dashboard.</li>
+    <li>Summarize audience, goals, matches, participating teams, winners, awards, and cards.</li>
+    <li>Provide a separate team-level view for comparing country performance.</li>
+    <li>Use PivotTables and PivotCharts to organize and visualize tournament and team summaries.</li>
+    <li>Connect the two dashboard pages through dedicated navigation icons.</li>
+    <li>Keep source data and supporting calculations in separate worksheets.</li>
+  </ul>
+</section>
+
+<section class="detail-section dashboard-gallery">
+  <h2>Dashboard Overview</h2>
+  <p>The workbook contains two dashboard pages with different analytical purposes. The first provides a tournament-wide historical overview; the second presents country-level performance details.</p>
+  <div class="case-wide"><figure><img src="assets/fifa-world-cup-page-1.png" alt="FIFA World Cup Dashboard Page 1 showing tournament overview, audience, goals, winners, awards and cards" loading="lazy"><figcaption>Dashboard Page 1 — World Cup overview and tournament highlights.</figcaption></figure></div>
+  <div class="case-wide"><figure><img src="assets/fifa-world-cup-page-2.png" alt="FIFA World Cup Dashboard Page 2 showing team performance, goals for and against, wins, losses and draws" loading="lazy"><figcaption>Dashboard Page 2 — country performance and goal statistics.</figcaption></figure></div>
+  <h3>Dashboard navigation</h3>
+  <p>The green football icon at the top-left of both dashboard pages navigates to Page 1. The red football icon navigates to Page 2.</p>
+  <p>The football-player image on Page 2 is a static decorative element used to enhance the dashboard layout; it is not a dynamic visual linked to the selected country.</p>
+</section>
+
+<section class="detail-section">
+  <h2>Key Performance Snapshot</h2>
+  <p>The following values are derived from the workbook's year-level database and dashboard measures.</p>
+  <div class="table-wrap"><table><thead><tr><th>Measure</th><th>Workbook value</th></tr></thead><tbody>
+    <tr><td>Tournament editions</td><td>22</td></tr>
+    <tr><td>Participating teams (sum of edition-level team counts)</td><td>489</td></tr>
+    <tr><td>Matches played</td><td>962</td></tr>
+    <tr><td>Goals scored</td><td>2,720</td></tr>
+    <tr><td>Total attendance</td><td>43,936,730</td></tr>
+    <tr><td>Yellow cards</td><td>2,576</td></tr>
+    <tr><td>Red cards</td><td>157</td></tr>
+  </tbody></table></div>
+  <div class="note"><strong>Metric definition:</strong> The 489 participating-team figure is the sum of the team counts for each tournament edition, not a count of unique national teams across the full history.</div>
+</section>
+
+<section class="detail-section">
+  <h2>Tournament-Level Analysis</h2>
+  <p>The first dashboard page combines tournament summary measures with visual comparisons of World Cup winners and award information. It brings several historical indicators together so that the overall tournament record can be explored from one view.</p>
+  <h3>Attendance measure clarification</h3>
+  <p>The workbook's “Highest attendances in a match” field contains a sum of 1,850,547 across its 22 year-level records. The dashboard displays this as approximately 1,850.55 thousand alongside Camp Nou, Barcelona. This is the sum aggregation of that field in the workbook, not the highest attendance at one individual match.</p>
+  <div class="note"><strong>Interpretation caution:</strong> The sum of a field labelled “Highest attendances in a match” should not be interpreted as one match's attendance. The maximum individual value in that field in the supplied workbook is 173,850.</div>
+</section>
+
+<section class="detail-section">
+  <h2>Team-Level Analysis</h2>
+  <p>The second dashboard page focuses on a selected country's World Cup record. Its visuals include goals scored by team, a goals-for versus goals-against comparison, and separate win, loss, and draw measures. The team selection panel is used to change the country shown in the dashboard.</p>
+  <h3>Example: Colombia</h3>
+  <p>With Colombia selected, the supplied workbook shows the following team-level values:</p>
+  <div class="table-wrap"><table><thead><tr><th>Measure</th><th>Colombia</th></tr></thead><tbody>
+    <tr><td>Goals For</td><td>32</td></tr><tr><td>Goals Against</td><td>30</td></tr>
+    <tr><td>Wins</td><td>9</td></tr><tr><td>Losses</td><td>10</td></tr>
+    <tr><td>Draws</td><td>3</td></tr><tr><td>Points</td><td>30</td></tr>
+  </tbody></table></div>
+</section>
+
+<section class="detail-section">
+  <h2>Supporting Worksheets</h2>
+  <p>The workbook contains seven worksheets that separate source data, supporting calculations, visual assets, and dashboard presentation.</p>
+  <div class="table-wrap"><table><thead><tr><th>Worksheet</th><th>Role in the workbook</th></tr></thead><tbody>
+    <tr><td>WC Database - Year</td><td>Tournament-level records by World Cup edition.</td></tr>
+    <tr><td>WC Database - Team</td><td>Country-level performance records.</td></tr>
+    <tr><td>ClipArts</td><td>Visual assets used in the workbook.</td></tr>
+    <tr><td>Pivot Tables-1</td><td>Supporting PivotTable summaries for dashboard analysis.</td></tr>
+    <tr><td>Pivot Tables-2</td><td>Additional supporting PivotTable summaries.</td></tr>
+    <tr><td>Dashboard Page-1</td><td>Tournament overview dashboard.</td></tr>
+    <tr><td>Dashboard Page-2</td><td>Country performance dashboard.</td></tr>
+  </tbody></table></div>
+  <h3>WC Database - Year</h3>
+  <p>This worksheet stores the tournament-level information used for the historical overview, including teams, matches played, goals scored, attendance, and cards.</p>
+  <div class="case-wide"><figure><img src="assets/fifa-wc-database-year.png" alt="WC Database Year worksheet containing tournament-level FIFA World Cup data" loading="lazy"><figcaption>WC Database - Year — tournament-level records.</figcaption></figure></div>
+  <h3>WC Database - Team</h3>
+  <p>This worksheet contains country-level performance fields, including goals for, goals against, wins, losses, draws, and points.</p>
+  <div class="case-wide"><figure><img src="assets/fifa-wc-database-team.png" alt="WC Database Team worksheet containing country-level World Cup performance data" loading="lazy"><figcaption>WC Database - Team — country-level performance records.</figcaption></figure></div>
+  <h3>Supporting PivotTables</h3>
+  <p>The supporting PivotTable worksheets provide summarized data used by the dashboard visuals.</p>
+  <div class="case-wide"><figure><img src="assets/fifa-pivot-tables-1.png" alt="FIFA World Cup workbook Pivot Tables worksheet screenshot 1" loading="lazy"><figcaption>Pivot Tables-1 — supporting tournament and team summaries.</figcaption></figure></div>
+  <div class="case-wide"><figure><img src="assets/fifa-pivot-tables-2.png" alt="FIFA World Cup workbook Pivot Tables worksheet screenshot 2" loading="lazy"><figcaption>Pivot Tables-2 — additional supporting summaries.</figcaption></figure></div>
+</section>
+
+<section class="detail-section">
+  <h2>Workbook Data Notes &amp; Limitations</h2>
+  <ul>
+    <li>The workbook's year-level database totals 2,720 goals, while the sum of “Goals For” in the team-level database is 2,689. These are different totals in the supplied workbook and are not reconciled here.</li>
+    <li>The source description provided for the project is “Internet”; a specific source website or URL is not identified in the workbook materials supplied for this case study.</li>
+    <li>The 43,936,730 attendance total and other aggregate measures are workbook-derived totals, not independently verified against an external historical database.</li>
+    <li>The football-player image on Dashboard Page 2 is static decoration, not a data-driven visualization.</li>
+  </ul>
+  <div class="note"><strong>Data integrity note:</strong> The year-level and team-level goal totals are both retained as they appear in their respective worksheets. No value has been silently adjusted to make the two totals match.</div>
+</section>
+
+<section class="detail-section">
+  <h2>Excel Features &amp; Techniques</h2>
+  <div class="table-wrap"><table><thead><tr><th>Feature</th><th>Role in the workbook</th></tr></thead><tbody>
+    <tr><td>Structured source worksheets</td><td>Separate tournament-level and team-level records.</td></tr>
+    <tr><td>PivotTables</td><td>Summarize source records for the dashboard views.</td></tr>
+    <tr><td>PivotCharts and dashboard visuals</td><td>Present tournament and team-level measures graphically.</td></tr>
+    <tr><td>Team selection controls</td><td>Allow the country-level dashboard view to focus on a selected team.</td></tr>
+    <tr><td>Dashboard navigation icons</td><td>Connect the two dashboard pages using green and red football icons.</td></tr>
+    <tr><td>Worksheet organization</td><td>Keep source data, supporting PivotTables, visual assets, and dashboards in separate sheets.</td></tr>
+  </tbody></table></div>
+</section>
+
+<section class="detail-section">
+  <h2>Conclusion</h2>
+  <p>The FIFA WC Dashboard demonstrates how Excel can be used to organize historical tournament data and present it through connected overview and team-performance dashboards. Its two-page structure combines tournament-level indicators with country-level comparisons, supported by separate data and PivotTable worksheets.</p>
+  <p>The workbook provides a useful exploratory view of World Cup history from 1930 to 2022. The accompanying notes preserve important distinctions in the source data, including the different goals totals in the year-level and team-level worksheets and the aggregation used for the highest-attendance field.</p>
+</section>
+
+<section class="detail-section">
+  <h2>GitHub Repository</h2>
+  <p><strong>FIFA_World_Cup_Dashboard</strong></p>
+  <p>The repository contains the original Excel workbook, case study PDF, README documentation, and supporting dashboard and worksheet screenshots.</p>
+  <p class="tools">Microsoft Excel · PivotTables · PivotCharts · Slicers · Dashboard navigation · Sports analytics</p>
+  <div class="actions"><a class="btn fill" href="https://github.com/KM-Rahman/FIFA_World_Cup_Dashboard/" target="_blank" rel="noopener noreferrer">VIEW GITHUB REPOSITORY ↗</a></div>
+</section>
+
+<section class="detail-section">
+  <h2>Case Study Report</h2>
+  <p>The accompanying PDF documents the dashboard pages, workbook structure, source data, key measures, and data interpretation notes.</p>
+  <div class="actions">
+    <a class="btn fill" href="assets/fifa-world-cup-dashboard-case-study.pdf" target="_blank" rel="noopener noreferrer">View Case Study PDF ↗</a>
+    <a class="btn" href="assets/fifa-world-cup-dashboard-case-study.pdf" download="FIFA_World_Cup_Dashboard_Case_Study.pdf">Download PDF ↓</a>
+  </div>
+</section>
+
+<div class="back-row"><a class="lnk" href="excel-projects.html">← Back to Excel projects</a></div>
+</main><footer><div class="wrap">© 2026 Kazi Mahfujur Rahman. All rights reserved.</div></footer></body></html>
