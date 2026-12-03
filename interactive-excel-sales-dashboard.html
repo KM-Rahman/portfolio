@@ -7,4 +7,224 @@
 /* Consistent visual treatment for screenshots throughout project detail pages */
 .detail-section img,.case-shot img,.case-hero-visual img{transition:transform .6s cubic-bezier(.2,.7,.2,1),filter .4s,box-shadow .4s}
 .detail-section img:hover,.case-shot img:hover,.case-hero-visual img:hover{transform:translateY(-4px) scale(1.012);filter:saturate(1.08) brightness(1.035);box-shadow:0 18px 38px rgba(0,0,0,.3)}
-</style></head><body><header><div class="wrap"><a class="brand" href="index.html#home">Kazi Mahfujur Rahman</a><nav aria-label="Main"><a href="index.html#home">Home</a><a href="index.html#about">About</a><a href="index.html#resume">Resume</a><a href="index.html#publications">Research</a><a class="on" href="index.html#projects">Projects</a><a href="index.html#contact">Contact</a></nav></div></header><main class="wrap page-shell"><div class="page-head"><div class="crumb"><a href="index.html#projects">Projects</a> / <a href="excel-projects.html">Excel Projects</a> / Interactive Excel Sales Dashboard</div><a class="lnk" href="excel-projects.html">← Back to Excel projects</a></div><div class="detail-hero"><div class="detail-copy"><span class="cat">Excel project</span><h1>Interactive Excel Sales Dashboard</h1><p>An Excel-based interactive sales dashboard with product, channel, region, and sales-person views.</p><div class="info-strip"><span class="pill">Microsoft Excel</span><span class="pill">PivotTables</span><span class="pill">Interactive reporting</span></div><div class="actions"><a class="btn fill" href="https://1drv.ms/x/c/4f66b77140e9936e/IQQJlDzxnliHTLsF2zfYQt1WAdPXNxbi3Y7i1iG6GJ9HiW0" target="_blank" rel="noopener noreferrer">Open live workbook ↗</a></div></div><img src="assets/excel-sales-dashboard.png" alt="Interactive Excel Sales Dashboard cover image"></div><section class="detail-section"><h2>Project overview</h2><p>An interactive dashboard that combines sales trendlines, top sales, product comparisons, channel mix, regional distribution, salesperson comparisons, slicers, and a date timeline.</p></section><section class="detail-section"><h2>What this project demonstrates</h2><ul><li>Organizing data and presenting information in a clear, decision-friendly format.</li><li>Applying the selected tools to a practical reporting or analytics use case.</li><li>Designing an experience that makes key information easier to explore.</li></ul></section><div class="back-row"><a class="lnk" href="excel-projects.html">← Back to Excel projects</a></div></main><footer><div class="wrap">© 2026 Kazi Mahfujur Rahman. All rights reserved.</div></footer></body></html>
+</style>
+<style id="excel-case-study-style">
+.detail-section{position:relative;overflow:hidden;margin:24px 0;padding:26px;border:1px solid var(--line2);border-radius:18px;background:linear-gradient(145deg,var(--card),color-mix(in srgb,var(--card) 84%,var(--tint)));box-shadow:0 12px 28px rgba(0,0,0,.17);transition:transform .32s ease,box-shadow .32s ease,border-color .32s ease}
+.detail-section:hover{transform:translateY(-3px);box-shadow:0 20px 38px rgba(0,0,0,.24);border-color:var(--accent)}
+.detail-section h2{display:flex;align-items:center;gap:12px;font-size:1.55rem;letter-spacing:-.025em;padding-bottom:13px;margin-bottom:18px}
+.detail-section h2:after{content:"";display:block;flex:1;height:2px;background:linear-gradient(90deg,var(--accent),transparent);opacity:.7}
+.detail-section h3{margin-top:22px;padding:10px 14px;border-left:3px solid var(--accent);border-radius:0 10px 10px 0;background:var(--tint);color:var(--text);font-size:1.05rem}
+.detail-section p,.detail-section li{line-height:1.8}
+.detail-section ul{padding-left:22px}.detail-section li{padding:5px 0}
+.detail-hero{position:relative;gap:34px;padding:26px;border:1px solid var(--line2);border-radius:20px;background:linear-gradient(135deg,var(--card),var(--tint));box-shadow:0 18px 42px rgba(0,0,0,.22);overflow:hidden}
+.detail-hero:before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:var(--accent)}
+.detail-copy h1{letter-spacing:-.035em}
+.detail-hero img{border-radius:16px;box-shadow:0 18px 44px rgba(0,0,0,.32)}
+.info-strip{gap:9px}.pill{padding:7px 14px;background:var(--tint);box-shadow:0 4px 12px rgba(0,0,0,.1);transition:transform .25s,background .25s}.pill:hover{transform:translateY(-2px)}
+.metric-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:20px 0}
+.metric-card{padding:18px 16px;border:1px solid var(--line2);border-radius:15px;background:linear-gradient(145deg,var(--tint),var(--card));box-shadow:0 9px 22px rgba(0,0,0,.13);transition:transform .28s,box-shadow .28s,border-color .28s}
+.metric-card:hover{transform:translateY(-4px);box-shadow:0 16px 30px rgba(0,0,0,.22);border-color:var(--accent)}
+.metric-card strong{display:block;color:var(--accent);font-size:clamp(1.45rem,3vw,2rem);line-height:1.15;margin-bottom:7px}
+.metric-card span{display:block;color:var(--muted);font-size:.82rem;line-height:1.45}
+.case-wide{margin:22px 0}.case-wide figure{margin:0;border:1px solid var(--line2);border-radius:16px;overflow:hidden;background:var(--tint);box-shadow:0 12px 30px rgba(0,0,0,.2)}
+.case-wide img{width:100%;height:auto;display:block;border-radius:0;transition:transform .55s,filter .4s}
+.case-wide figure:hover img{transform:scale(1.012);filter:saturate(1.08) brightness(1.04)}
+.case-wide figcaption{padding:12px 16px;color:var(--muted);font-size:.86rem;border-top:1px solid var(--line2)}
+.table-wrap{border:1px solid var(--line2);border-radius:14px;overflow-x:auto;box-shadow:0 10px 24px rgba(0,0,0,.13)}
+.table-wrap table{border-collapse:collapse;width:100%}
+.table-wrap thead th{background:#173746!important;color:#fff!important;font-weight:700}
+.table-wrap tbody tr:nth-child(even){background:var(--tint)}
+.table-wrap tbody td{color:var(--text);line-height:1.6}
+.table-wrap th,.table-wrap td{padding:11px 13px;border-bottom:1px solid var(--line2);text-align:left}
+.note{padding:17px 19px;border:1px solid var(--line2);border-left:4px solid var(--accent);border-radius:12px;background:var(--tint);color:var(--text);box-shadow:0 8px 20px rgba(0,0,0,.12);margin:18px 0}
+.actions .btn{transition:transform .25s,box-shadow .25s}
+.actions .btn:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(0,0,0,.22)}
+@media(max-width:760px){.detail-hero{padding:18px;grid-template-columns:1fr}.detail-section{padding:19px;margin:17px 0}.detail-section h2{font-size:1.3rem}.detail-hero img{margin-top:6px}.metric-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.metric-grid{grid-template-columns:1fr 1fr}.metric-card{padding:14px 12px}}
+@media(prefers-reduced-motion:reduce){.detail-section,.detail-section img,.metric-card,.btn,.pill{transition:none!important}}
+</style>
+</head><body><header><div class="wrap"><a class="brand" href="index.html#home">Kazi Mahfujur Rahman</a><nav aria-label="Main"><a href="index.html#home">Home</a><a href="index.html#about">About</a><a href="index.html#resume">Resume</a><a href="index.html#publications">Research</a><a class="on" href="index.html#projects">Projects</a><a href="index.html#contact">Contact</a></nav></div></header>
+<main class="wrap page-shell">
+<div class="page-head">
+  <div class="crumb"><a href="index.html#projects">Projects</a> / <a href="excel-projects.html">Excel Projects</a> / Interactive Excel Sales Dashboard</div>
+  <a class="lnk" href="excel-projects.html">← Back to Excel projects</a>
+</div>
+
+<div class="detail-hero">
+  <div class="detail-copy">
+    <span class="cat">Excel project</span>
+    <h1>Interactive Excel Sales Dashboard</h1>
+    <p>An interactive sales reporting workbook that brings order-level data, product and channel comparisons, regional performance, salesperson rankings, and monthly trends into a single dashboard experience.</p>
+    <div class="info-strip">
+      <span class="pill">Microsoft Excel</span><span class="pill">PivotTables</span><span class="pill">PivotCharts</span>
+      <span class="pill">Slicers</span><span class="pill">Timeline</span><span class="pill">Sales analytics</span>
+    </div>
+    <div class="actions">
+      <a class="btn fill" href="https://1drv.ms/x/c/4f66b77140e9936e/IQQJlDzxnliHTLsF2zfYQt1WAdPXNxbi3Y7i1iG6GJ9HiW0" target="_blank" rel="noopener noreferrer">Open live workbook ↗</a>
+      <a class="btn" href="https://github.com/KM-Rahman/Interactive_Excel_Sales_Dashboard" target="_blank" rel="noopener noreferrer">GitHub repository ↗</a>
+    </div>
+  </div>
+  <img src="assets/excel-sales-dashboard.png" alt="Interactive Excel Sales Dashboard cover image">
+</div>
+
+<section class="detail-section">
+  <h2>Project Overview</h2>
+  <p>The Interactive Excel Sales Dashboard provides a consolidated view of sales activity across four years, from 2015 to 2018. It organizes the reporting experience around six dashboard views: Top Sales, Sales Trendline, Product Comparison, Channel, Region, and Sales Person.</p>
+  <p>The workbook separates the main dashboard from its source data and supporting analysis worksheets. PivotTable-based summaries and chart views support comparisons, while slicers and a date timeline provide interactive filtering controls.</p>
+  <div class="metric-grid">
+    <div class="metric-card"><strong>129</strong><span>Sales records in the Master Data worksheet</span></div>
+    <div class="metric-card"><strong>3.30M</strong><span>Total recorded sales (workbook units)</span></div>
+    <div class="metric-card"><strong>2015–2018</strong><span>Recorded transaction date range</span></div>
+    <div class="metric-card"><strong>7</strong><span>Fields in the source data table</span></div>
+  </div>
+  <div class="note"><strong>Data note:</strong> The workbook does not specify a currency. The total is therefore presented as a numeric sales amount in the workbook's units, without adding a currency symbol.</div>
+</section>
+
+<section class="detail-section">
+  <h2>Project Objectives</h2>
+  <ul>
+    <li>Consolidate multiple sales perspectives into one interactive dashboard.</li>
+    <li>Compare sales across product types, sales channels, regions, and salespeople.</li>
+    <li>Present order-level sales rankings and monthly sales movement over time.</li>
+    <li>Use PivotTables and PivotCharts to summarize the underlying sales records.</li>
+    <li>Provide slicers and a date timeline for interactive exploration.</li>
+    <li>Organize source data and supporting analysis into dedicated worksheets.</li>
+  </ul>
+</section>
+
+<section class="detail-section">
+  <h2>Dashboard Overview</h2>
+  <p>The main dashboard arranges six visual components in a single screen. Each view focuses on a different sales dimension, allowing the user to compare performance without manually switching between the supporting worksheets.</p>
+  <div class="case-wide"><figure><img src="assets/excel-sales-dashboard-detail.png" alt="Full Interactive Excel Sales Dashboard with Top Sales, Sales Trendline, Product Comparison, Channel, Region, Sales Person and slicers" loading="lazy"><figcaption>Main dashboard — six sales views with salesperson, region, product type, sales channel, and date controls.</figcaption></figure></div>
+  <div class="table-wrap"><table><thead><tr><th>Dashboard component</th><th>What it presents</th></tr></thead><tbody>
+    <tr><td>Top Sales</td><td>Horizontal ranking of order IDs by sales amount.</td></tr>
+    <tr><td>Sales Trendline</td><td>Monthly sales movement across 2015–2018.</td></tr>
+    <tr><td>Product Comparison</td><td>Comparison of Basic, Classic, and Premium product types.</td></tr>
+    <tr><td>Channel</td><td>Sales channel comparison across Direct, Online, and Retail.</td></tr>
+    <tr><td>Region</td><td>Regional distribution across East, North, South, and West.</td></tr>
+    <tr><td>Sales Person</td><td>Sales comparison for John, Linda, Paul, and Victor.</td></tr>
+  </tbody></table></div>
+</section>
+
+<section class="detail-section">
+  <h2>Key Performance Snapshot</h2>
+  <p>The following values are calculated directly from the 129 records in the workbook's Master Data worksheet.</p>
+  <div class="table-wrap"><table><thead><tr><th>Measure</th><th>Value</th></tr></thead><tbody>
+    <tr><td>Total recorded sales</td><td>3,304,230</td></tr>
+    <tr><td>Number of sales records</td><td>129</td></tr>
+    <tr><td>First recorded date</td><td>5 January 2015</td></tr>
+    <tr><td>Last recorded date</td><td>19 December 2018</td></tr>
+  </tbody></table></div>
+  <p class="note"><strong>Interpretation:</strong> These are workbook-level totals calculated from the visible Master Data records. They are not represented as audited financial results, and the workbook does not identify the currency.</p>
+</section>
+
+<section class="detail-section">
+  <h2>Sales Performance by Dimension</h2>
+  <h3>Sales by Region</h3>
+  <p>South records the largest sales total among the four regions, followed by North, West, and East.</p>
+  <div class="table-wrap"><table><thead><tr><th>Region</th><th>Recorded sales</th></tr></thead><tbody>
+    <tr><td>South</td><td>1,135,060</td></tr><tr><td>North</td><td>1,025,750</td></tr><tr><td>West</td><td>614,100</td></tr><tr><td>East</td><td>529,320</td></tr>
+  </tbody></table></div>
+  <h3>Sales by Product Type</h3>
+  <p>Classic contributes the largest sales total, followed by Basic and Premium.</p>
+  <div class="table-wrap"><table><thead><tr><th>Product type</th><th>Recorded sales</th></tr></thead><tbody>
+    <tr><td>Classic</td><td>1,519,720</td></tr><tr><td>Basic</td><td>1,182,800</td></tr><tr><td>Premium</td><td>601,710</td></tr>
+  </tbody></table></div>
+  <h3>Sales by Channel</h3>
+  <p>Online is the largest channel by recorded sales, followed by Retail and Direct.</p>
+  <div class="table-wrap"><table><thead><tr><th>Sales channel</th><th>Recorded sales</th></tr></thead><tbody>
+    <tr><td>Online</td><td>1,694,080</td></tr><tr><td>Retail</td><td>1,067,290</td></tr><tr><td>Direct</td><td>542,860</td></tr>
+  </tbody></table></div>
+  <h3>Sales by Person</h3>
+  <p>John has the highest recorded sales total among the four salespeople in the workbook, followed by Paul, Linda, and Victor.</p>
+  <div class="table-wrap"><table><thead><tr><th>Sales person</th><th>Recorded sales</th></tr></thead><tbody>
+    <tr><td>John</td><td>1,218,470</td></tr><tr><td>Paul</td><td>972,300</td></tr><tr><td>Linda</td><td>671,820</td></tr><tr><td>Victor</td><td>441,640</td></tr>
+  </tbody></table></div>
+</section>
+
+<section class="detail-section">
+  <h2>Supporting Worksheets</h2>
+  <p>The workbook contains dedicated worksheets for the dashboard, source data, and supporting summaries. The screenshots below show the Master Data, Top Sales, and Sales Trendline sheets.</p>
+  <h3>Master Data</h3>
+  <p>The Master Data sheet contains the transaction-level fields used in the analysis: Order ID, Date, Sales Person, Region, Products Type, Sales Channel, and Sales.</p>
+  <div class="case-wide"><figure><img src="assets/excel-sales-master-data.png" alt="Excel Master Data worksheet showing order ID, date, salesperson, region, product type, sales channel and sales amount" loading="lazy"><figcaption>Master Data — structured order-level sales records with filterable column headings.</figcaption></figure></div>
+  <h3>Top Sales</h3>
+  <p>The Top Sales worksheet shows a PivotTable with order IDs and summed sales, accompanied by a horizontal bar chart and slicers. The displayed PivotTable screenshot shows a Grand Total of 1,260,000 for its visible filter context; this is not substituted for the full Master Data total.</p>
+  <div class="case-wide"><figure><img src="assets/excel-sales-top-sales.png" alt="Top Sales worksheet with PivotTable ranking order IDs by sum of sales and slicers" loading="lazy"><figcaption>Top Sales — order-level sales ranking and supporting PivotTable view.</figcaption></figure></div>
+  <h3>Sales Trendline</h3>
+  <p>The Sales Trendline worksheet groups sales by year and month and includes a line chart and date timeline. The visible PivotTable reports 729,300 for 2015 and 659,120 for 2016 in the supplied screenshot. The chart shows monthly variation through the displayed period.</p>
+  <div class="case-wide"><figure><img src="assets/excel-sales-trendline.png" alt="Sales Trendline worksheet with monthly sales PivotTable, line chart and date timeline" loading="lazy"><figcaption>Sales Trendline — monthly aggregation, multi-year line chart, and date timeline.</figcaption></figure></div>
+</section>
+
+<section class="detail-section">
+  <h2>Data Structure &amp; Workbook Organization</h2>
+  <p>The Master Data table contains seven fields. The workbook has nine worksheets, each with a separate role in presenting or supporting the analysis.</p>
+  <div class="table-wrap"><table><thead><tr><th>Worksheet</th><th>Role</th></tr></thead><tbody>
+    <tr><td>Dashboard</td><td>Main interactive dashboard view.</td></tr>
+    <tr><td>Master Data</td><td>Order-level source data.</td></tr>
+    <tr><td>Top Sales</td><td>Order ranking and supporting summary.</td></tr>
+    <tr><td>Sales Trendline</td><td>Monthly sales summary and trend chart.</td></tr>
+    <tr><td>Product</td><td>Supporting product analysis worksheet.</td></tr>
+    <tr><td>Channel</td><td>Supporting sales channel analysis worksheet.</td></tr>
+    <tr><td>Region</td><td>Supporting regional analysis worksheet.</td></tr>
+    <tr><td>Person</td><td>Supporting salesperson analysis worksheet.</td></tr>
+    <tr><td>Icons</td><td>Workbook visual assets.</td></tr>
+  </tbody></table></div>
+</section>
+
+<section class="detail-section">
+  <h2>Filters &amp; Interactivity</h2>
+  <p>The main dashboard displays slicers for Sales Person, Region, Products Type, and Sales Channel, along with a Date timeline. These controls are intended to let users explore the dashboard by selected categories and date periods.</p>
+  <p>The workbook visibly contains these controls. Their individual cross-filter relationships and behavior across every chart have not been independently tested for this case study.</p>
+</section>
+
+<section class="detail-section">
+  <h2>Excel Features &amp; Techniques</h2>
+  <div class="table-wrap"><table><thead><tr><th>Feature</th><th>Role in the workbook</th></tr></thead><tbody>
+    <tr><td>Structured data table</td><td>Organizes the order-level source records under consistent field headings.</td></tr>
+    <tr><td>PivotTables</td><td>Summarize sales by order and by month/year in the supplied supporting sheets.</td></tr>
+    <tr><td>PivotCharts</td><td>Present summarized sales as horizontal bar and line charts, alongside dashboard visuals.</td></tr>
+    <tr><td>Slicers</td><td>Provide interactive category filtering for salesperson, region, product type, and sales channel.</td></tr>
+    <tr><td>Date timeline</td><td>Provides a date-based filtering interface at month level.</td></tr>
+    <tr><td>Worksheet organization</td><td>Separates the dashboard, source data, and supporting analysis sheets.</td></tr>
+  </tbody></table></div>
+</section>
+
+<section class="detail-section">
+  <h2>Key Observations</h2>
+  <ul>
+    <li>South is the highest-sales region in the supplied Master Data records, while East has the lowest recorded total.</li>
+    <li>Classic is the largest product type by sales, with Premium the smallest.</li>
+    <li>Online is the largest sales channel by recorded sales.</li>
+    <li>John has the highest recorded sales total among the four listed salespeople.</li>
+    <li>The monthly trend chart shows substantial variation between months, supporting the need to view performance over time rather than relying only on an overall total.</li>
+  </ul>
+  <div class="note"><strong>Scope note:</strong> These comparisons are descriptive summaries of the workbook's 129 records. They do not establish why one category outperforms another or imply causation.</div>
+</section>
+
+<section class="detail-section">
+  <h2>Conclusion</h2>
+  <p>The Interactive Excel Sales Dashboard demonstrates how Excel's structured data, PivotTables, PivotCharts, slicers, and date timeline can be combined into a multi-dimensional sales reporting interface. The workbook supports comparisons by product type, sales channel, region, salesperson, order, and time, while keeping the source data and supporting summaries organized across dedicated worksheets.</p>
+  <p>Analysis of the workbook adds a verified snapshot of 129 records and 3,304,230 in total recorded sales units, with the reporting period running from 5 January 2015 to 19 December 2018. The currency is not specified in the source workbook.</p>
+</section>
+
+<section class="detail-section">
+  <h2>GitHub Repository</h2>
+  <p><strong>Interactive_Excel_Sales_Dashboard</strong></p>
+  <p>The repository contains the original Excel workbook, screenshot-based case study PDF, README documentation, and supporting screenshots.</p>
+  <p class="tools">Microsoft Excel · PivotTables · PivotCharts · Slicers · Timeline · Sales analytics</p>
+  <div class="actions"><a class="btn fill" href="https://github.com/KM-Rahman/Interactive_Excel_Sales_Dashboard" target="_blank" rel="noopener noreferrer">VIEW GITHUB REPOSITORY ↗</a></div>
+</section>
+
+<section class="detail-section">
+  <h2>Case Study Report</h2>
+  <p>Read or download the accompanying PDF case study, which documents the dashboard design, workbook structure, supporting analysis sheets, and evidence limitations.</p>
+  <div class="actions">
+    <a class="btn fill" href="assets/interactive-excel-sales-dashboard-case-study.pdf" target="_blank" rel="noopener noreferrer">View Case Study PDF ↗</a>
+    <a class="btn" href="assets/interactive-excel-sales-dashboard-case-study.pdf" download="Interactive_Excel_Sales_Dashboard_Case_Study.pdf">Download PDF ↓</a>
+  </div>
+</section>
+
+<div class="back-row"><a class="lnk" href="excel-projects.html">← Back to Excel projects</a></div>
+</main>
+<footer><div class="wrap">© 2026 Kazi Mahfujur Rahman. All rights reserved.</div></footer></body></html>
